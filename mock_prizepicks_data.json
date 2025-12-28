@@ -1,0 +1,88 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "type": "projection",
+      "attributes": {
+        "line_score": 25.5,
+        "description": "Points",
+        "start_time": "2023-10-27T19:00:00-04:00",
+        "stat_type": "Points"
+      },
+      "relationships": {
+        "league": {
+          "data": {
+            "id": "7",
+            "type": "league"
+          }
+        },
+        "new_player": {
+          "data": {
+            "id": "100",
+            "type": "new_player"
+          }
+        }
+      }
+    },
+    {
+      "id": "2",
+      "type": "projection",
+      "attributes": {
+        "line_score": 1.5,
+        "description": "Goals",
+        "start_time": "2023-10-27T20:00:00-04:00",
+        "stat_type": "Goals"
+      },
+      "relationships": {
+        "league": {
+          "data": {
+            "id": "8",
+            "type": "league"
+          }
+        },
+        "new_player": {
+          "data": {
+            "id": "200",
+            "type": "new_player"
+          }
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "id": "7",
+      "type": "league",
+      "attributes": {
+        "name": "NBA",
+        "image_url": "https://example.com/nba.png"
+      }
+    },
+    {
+      "id": "8",
+      "type": "league",
+      "attributes": {
+        "name": "NHL",
+        "image_url": "https://example.com/nhl.png"
+      }
+    },
+    {
+      "id": "100",
+      "type": "new_player",
+      "attributes": {
+        "name": "LeBron James",
+        "team": "LAL",
+        "position": "SF"
+      }
+    },
+    {
+      "id": "200",
+      "type": "new_player",
+      "attributes": {
+        "name": "Connor McDavid",
+        "team": "EDM",
+        "position": "C"
+      }
+    }
+  ]
+}
